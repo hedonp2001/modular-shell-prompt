@@ -1,0 +1,6 @@
+{
+  "separator": " ",
+  "color": "1",
+  "disabled": "",
+  "segments": ["git", "exit_code"]
+}
